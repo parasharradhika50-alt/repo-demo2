@@ -12,7 +12,7 @@ public class clsss9 {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		WebDriver driver=new ChromeDriver();
-		driver.get("https://tutorialsninja.com/demo/");
+		driver.get("https://tutorialsninja.com/demo/5566");
 		driver.manage().window().maximize();
 		WebElement dop=driver.findElement(By.linkText("Desktops"));
 		Actions a=new Actions(driver);
